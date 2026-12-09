@@ -1,0 +1,53 @@
+{
+  "name": "korean-llm-chat",
+  "version": "1.0.0",
+  "description": "여러 LLM 모델 목록을 조회하고 대화를 호출하는 Node.js 라이브러리 | List available LLM models and call chat completions.",
+  "keywords": [
+    "korean",
+    "korea",
+    "llm",
+    "chat-api",
+    "ai-chat",
+    "deepseek",
+    "LLM채팅",
+    "AI채팅",
+    "챗봇API",
+    "대화형AI",
+    "모델목록",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/llm_chat?utm_source=npm&utm_medium=lib&utm_campaign=korean-llm-chat",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-llm-chat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-llm-chat/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
