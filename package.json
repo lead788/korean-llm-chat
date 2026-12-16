@@ -1,6 +1,6 @@
 {
   "name": "korean-llm-chat",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "여러 LLM 모델 목록을 조회하고 대화를 호출하는 Node.js 라이브러리 | List available LLM models and call chat completions. | chat(), listModels() | APICK REST API client",
   "keywords": [
     "korean",
